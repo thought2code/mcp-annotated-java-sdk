@@ -89,13 +89,13 @@ This project deliberately stays focused:
 <dependency>
     <groupId>io.github.thought2code</groupId>
     <artifactId>mcp-annotated-java-sdk</artifactId>
-    <version>0.21.0</version>
+    <version>0.22.0</version>
 </dependency>
 ```
 
 **Gradle:**
 ```gradle
-implementation 'io.github.thought2code:mcp-annotated-java-sdk:0.21.0'
+implementation 'io.github.thought2code:mcp-annotated-java-sdk:0.22.0'
 ```
 
 #### Step 2: Create Configuration File
